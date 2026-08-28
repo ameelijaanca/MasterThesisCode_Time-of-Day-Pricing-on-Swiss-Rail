@@ -2,7 +2,7 @@
 
 This repository contains the code developed for my Master's thesis:
 
-**“Peak Pricing on Swiss Rail: From Departure-Time Choice Modelling to MATSim Simulation”**
+**“Time-of-Day Pricing on Swiss Rail: From Departure-Time Choice Modelling to MATSim Simulation”**
 
 The code covers the modelling, simulation, analysis, and visualisation used in the thesis to investigate the effects of peak pricing on Swiss rail travel behaviour.
 
