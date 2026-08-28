@@ -1,6 +1,0 @@
-pandas
-numpy<2
-biogeme
-matplotlib
-openpyxl
-geopandas
